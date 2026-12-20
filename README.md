@@ -10,4 +10,10 @@
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤ　ㅤㅤ ㅤㅤ ㅤㅤㅤ ㅤ  ㅤ![](https://komarev.com/ghpvc/?username=mora-xxx&style=for-the-badge&color=cd9390&label=✦)
 ㅤ
-
+<br>
+<br>
+<br>
+<p align="center">
+<img width="630" height="400" alt="image" src="https://psv4.vkuserphoto.ru/s/v1/d2/bouTcZ99NhNFAUSGqTPLPoWM70HAh7d2PLdIFbFDv1IZOQUUzhS0vO9x5OXUbAaJOIpDnvohm7NjleoJmvRCZrjUVFshorrUrCklnhJ_aPZiOQAe1jsG4TkwjvmDa1YToY_T3130PoOM/Illustration_20261220.png" 
+" />
+</p>
